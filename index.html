@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Wai Hang Wong</title>
-  <meta name="description" content="Academic homepage of Wai Hang Wong, an undergraduate student in Artificial Intelligence at Wuhan University and incoming graduate student in Artificial Intelligence at Tsinghua University.">
+  <meta name="description" content="Wai Hang Wong — AI agents, embodied AI, and human-AI interaction. Explore GameTrace, OpenAvatar, ScamShield, DayDream, research tools, and community projects.">
   <link rel="canonical" href="https://timesbye.github.io/waihangwong.github.io/">
   <meta property="og:title" content="Wai Hang Wong">
   <meta property="og:description" content="Undergraduate Student in Artificial Intelligence at Wuhan University; Incoming Graduate Student in Artificial Intelligence at Tsinghua University.">
@@ -644,6 +644,17 @@
         width: 100%;
       }
     }
+
+    .section-caption { margin-top: 14px; color: var(--muted); font-size: 14px; }
+    .projects-intro { color: var(--secondary); margin-bottom: 2px; }
+    .project-card .project-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; padding: 0; list-style: none; }
+    .project-status { color: var(--teal) !important; font-size: 12px; font-weight: 700; margin-bottom: 8px !important; }
+    .project-card .project-features { margin-bottom: 14px; }
+    .project-card .project-note { font-size: 13px; color: var(--muted); margin-top: 14px; }
+    .project-links { display: flex; flex-wrap: wrap; gap: 12px 20px; font-size: 14px; font-weight: 700; }
+    .project-links a { overflow-wrap: anywhere; }
+    section[id] { scroll-margin-top: 100px; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
   <script type="application/ld+json">
     {
@@ -712,7 +723,7 @@
 
       <div class="hero-summary">
         <p class="hero-intro">
-          I am interested in LLM agents, embodied AI, world models, and human-AI interaction. My current interests focus on agent evaluation, interactive decision-making systems, and embodied virtual agents.
+          I build AI agents and interactive tools across virtual avatars, basketball video, personal writing, and robotics communities. My interests span LLM agents, embodied AI, world models, and human-AI interaction.
         </p>
         <ul class="hero-facts" aria-label="Profile facts">
           <li>Wuhan University</li>
@@ -721,7 +732,8 @@
           <li><a href="mailto:2022312111106@whu.edu.cn">2022312111106@whu.edu.cn</a></li>
         </ul>
         <div class="actions" aria-label="Primary links">
-          <a class="button" href="mailto:2022312111106@whu.edu.cn">Email</a>
+          <a class="button" href="#projects">Explore projects</a>
+          <a class="button secondary" href="mailto:2022312111106@whu.edu.cn">Email</a>
           <a class="button secondary" href="https://github.com/timesbye" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
       </div>
@@ -780,40 +792,83 @@
         <div>
           <span class="section-kicker">Projects</span>
           <h2 id="projects-title">Selected Projects</h2>
+          <p class="section-caption">AI systems, useful tools, and communities built around human interaction.</p>
         </div>
         <div class="projects">
+          <p class="projects-intro">Explore the code, try a deployed app, or follow a prototype. Each project shows its current stage and available entry points.</p>
           <article class="project-card">
-            <h3>OpenAvatar-AgentUI</h3>
-            <ul class="project-tags" aria-label="OpenAvatar-AgentUI tags">
-              <li>Embodied AI</li>
-              <li>Virtual Agent</li>
-              <li>Unity</li>
-            </ul>
-            <p>
-              A Unity-based virtual avatar agent interface that integrates dialogue state, emotion, action control, and multimodal interaction. The system explores how virtual agents can express reasoning states and interact with users through speech, facial expression, and body actions.
-            </p>
-            <ul>
-              <li>Dialogue state and emotion visualization</li>
-              <li>Avatar expression and action control</li>
-              <li>Multimodal human-agent interaction</li>
-            </ul>
+            <p class="project-status">Hackathon prototype · Team 09</p>
+            <h3>GameTrace · The Second Game Tracer</h3>
+            <ul class="project-tags" aria-label="GameTrace · The Second Game Tracer technologies"><li>Basketball video</li><li>AI storytelling</li><li>AWS</li></ul>
+            <p>An AWS workbench for turning basketball footage into source-timed commentary and Second Look stories. It connects video evidence, storyboards, voice narration, overlays, rendering, and playback in one workflow.</p>
+            <ul class="project-features"><li>English commentary, subtitles, and slow-motion review</li><li>Source-linked evidence and editable video stories</li></ul>
+            <p class="project-note">Prototype demonstrations; player tracking and tactical interpretation remain under evaluation.</p>
+            <div class="project-links"><a href="https://dchsd7m4yjjvw.cloudfront.net/" target="_blank" rel="noopener noreferrer">Watch the demo <span aria-hidden="true">↗</span></a></div>
           </article>
 
           <article class="project-card">
-            <h3>CamShield</h3>
-            <ul class="project-tags" aria-label="CamShield tags">
-              <li>Computer Vision</li>
-              <li>Privacy Protection</li>
-              <li>Security</li>
-            </ul>
-            <p>
-              A computer vision project focused on camera-based privacy protection and visual security. The project explores how vision techniques can be used to detect, monitor, and protect sensitive visual information in practical scenarios.
-            </p>
-            <ul>
-              <li>Camera-based visual privacy protection</li>
-              <li>Sensitive visual information detection</li>
-              <li>Practical security-oriented vision workflows</li>
-            </ul>
+            <p class="project-status">Open-source framework</p>
+            <h3>OpenAvatar</h3>
+            <ul class="project-tags" aria-label="OpenAvatar technologies"><li>Unity</li><li>VRM</li><li>LLM interface</li></ul>
+            <p>A virtual agent interface that maps structured language-model responses to dialogue, avatar expressions, and animation. Built with Unity and VRM, it supports Ollama and custom JSON API providers.</p>
+            <ul class="project-features"><li>Expression and action control through structured responses</li><li>Configurable local and remote model connections</li></ul>
+            <div class="project-links"><a href="https://github.com/timesbye/OPEN-AVATAR" target="_blank" rel="noopener noreferrer">Source &amp; setup <span aria-hidden="true">↗</span></a></div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-status">Open-source hackathon prototype</p>
+            <h3>ScamShield</h3>
+            <ul class="project-tags" aria-label="ScamShield technologies"><li>Android</li><li>Gemma</li><li>FastAPI</li></ul>
+            <p>An Android anti-scam prototype that combines local rules, Gemma-based analysis, and web checks to explain risks in user-authorized messages and screen content.</p>
+            <ul class="project-features"><li>Risk explanations and verification prompts</li><li>Android client with a Python backend</li></ul>
+            <p class="project-note">An experimental risk-checking assistant; detection effectiveness is not established.</p>
+            <div class="project-links"><a href="https://github.com/timesbye/ScamShield-Gemma4" target="_blank" rel="noopener noreferrer">Source &amp; demo guide <span aria-hidden="true">↗</span></a></div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-status">Open-source workflow toolkit</p>
+            <h3>ReSearching Workflow Toolkit</h3>
+            <ul class="project-tags" aria-label="ReSearching Workflow Toolkit technologies"><li>Skills</li><li>Research tooling</li><li>Python</li></ul>
+            <p>Reusable prompt modules and project templates for literature review, critical ideation, experiment planning, figure making, writing, and review. The toolkit helps users carry context across stages of a research workflow.</p>
+            <ul class="project-features"><li>Task routing and reusable Skill modules</li><li>Project templates and a prompt-generating CLI</li></ul>
+            <div class="project-links"><a href="https://github.com/timesbye/ALL-in-ALL_ReSearching_Workflow_Skill" target="_blank" rel="noopener noreferrer">Source &amp; workflows <span aria-hidden="true">↗</span></a></div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-status">Invitation-only beta</p>
+            <h3>DayDream</h3>
+            <ul class="project-tags" aria-label="DayDream technologies"><li>Personal writing</li><li>AI-assisted stories</li><li>Web app</li></ul>
+            <p>A diary and storybook workspace connecting everyday notes, calendar tasks, people cards, and editable chapters. Original facts stay available while users review and shape AI-assisted narratives before adding them to a book.</p>
+            <ul class="project-features"><li>Diary capture, chapter editing, and book reading</li><li>Account-separated workspaces and backup export</li></ul>
+            <div class="project-links"><a href="https://daydream-eight-beta.vercel.app/" target="_blank" rel="noopener noreferrer">Open DayDream · sign-in required <span aria-hidden="true">↗</span></a></div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-status">Public MVP</p>
+            <h3>Gathering</h3>
+            <ul class="project-tags" aria-label="Gathering technologies"><li>Campus research</li><li>Questionnaires</li><li>Community</li></ul>
+            <p>A campus research community where researchers publish studies and participants contribute responses. It supports Markdown and TSV questionnaire imports, participation points, and result views.</p>
+            <ul class="project-features"><li>Study publishing, response collection, and withdrawal</li><li>Results charts and an administrator overview</li></ul>
+            <div class="project-links"><a href="https://gathering-campus.vercel.app/" target="_blank" rel="noopener noreferrer">Explore Gathering <span aria-hidden="true">↗</span></a></div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-status">Deployed community · device prototypes in development</p>
+            <h3>Companion Protocol · 共伴协议</h3>
+            <ul class="project-tags" aria-label="Companion Protocol · 共伴协议 technologies"><li>Open robotics</li><li>Wearables</li><li>Human-agent interaction</li></ul>
+            <p>A developer community connecting wearables, AI agents, and open robots through project pages, documentation, and discussion. Reachy&amp;Us explores a smart-glasses-to-agent-to-Reachy-Mini interaction loop.</p>
+            <ul class="project-features"><li>Member profiles, discussions, replies, and project documentation</li><li>Interactive 3D companion and a Reachy&amp;Us project walkthrough</li></ul>
+            <p class="project-note">Reachy&amp;Us is a hackathon prototype; the project page includes architecture and preset examples.</p>
+            <div class="project-links"><a href="https://cpc-robot.vercel.app/" target="_blank" rel="noopener noreferrer">Visit the community <span aria-hidden="true">↗</span></a><a href="https://cpc-robot.vercel.app/projects/reachy-and-us" target="_blank" rel="noopener noreferrer">Reachy&amp;Us project <span aria-hidden="true">↗</span></a></div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-status">Open-source learning template</p>
+            <h3>Campus Interaction Platform</h3>
+            <ul class="project-tags" aria-label="Campus Interaction Platform technologies"><li>JavaWeb</li><li>MySQL</li><li>Tomcat</li></ul>
+            <p>A starter template for campus task collaboration, built with Servlet, JSP, JDBC, MySQL, and Tomcat. It brings together accounts, task publishing, order tracking, comments, messaging, and administration.</p>
+            <ul class="project-features"><li>End-to-end campus collaboration examples</li><li>A codebase for learning and rapid prototyping</li></ul>
+            <div class="project-links"><a href="https://github.com/timesbye/campus-interaction-platform" target="_blank" rel="noopener noreferrer">Source &amp; setup <span aria-hidden="true">↗</span></a></div>
           </article>
         </div>
       </div>
@@ -868,7 +923,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <span>&copy; 2026 Wai Hang Wong</span>
-      <span>Last updated June 2026</span>
+      <span>Last updated October 2026</span>
     </div>
   </footer>
 </body>
