@@ -11,651 +11,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://timesbye.github.io/waihangwong.github.io/">
   <meta property="og:image" content="https://timesbye.github.io/waihangwong.github.io/assets/profile.jpg">
-  <style>
-    :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --text: #0f172a;
-      --secondary: #475569;
-      --muted: #64748b;
-      --blue: #2563eb;
-      --navy: #1e3a8a;
-      --border: #e2e8f0;
-      --light-blue: #eff6ff;
-      --tag-bg: #dbeafe;
-      --teal: #0f766e;
-      --shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      font-size: 16px;
-      line-height: 1.65;
-      letter-spacing: 0;
-      overflow-x: hidden;
-    }
-
-    a {
-      color: var(--blue);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    img {
-      display: block;
-      max-width: 100%;
-    }
-
-    .skip-link {
-      position: absolute;
-      left: 16px;
-      top: -48px;
-      z-index: 100;
-      padding: 8px 12px;
-      background: var(--text);
-      color: #fff;
-      border-radius: 6px;
-    }
-
-    .skip-link:focus {
-      top: 12px;
-    }
-
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: rgba(255, 255, 255, 0.94);
-      border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(12px);
-    }
-
-    .nav {
-      max-width: 1080px;
-      width: 100%;
-      height: 64px;
-      margin: 0 auto;
-      padding: 0 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .brand {
-      color: var(--text);
-      font-size: 15px;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      font-size: 14px;
-    }
-
-    .nav-links a {
-      color: var(--secondary);
-      font-weight: 600;
-    }
-
-    .nav-links a:hover {
-      color: var(--blue);
-    }
-
-    .container {
-      max-width: 1080px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    .hero {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 310px;
-      grid-template-areas:
-        "intro portrait"
-        "summary portrait";
-      gap: 22px 56px;
-      align-items: center;
-      padding: 72px 0 54px;
-      min-width: 0;
-    }
-
-    .hero-copy {
-      grid-area: intro;
-      min-width: 0;
-    }
-
-    .hero-summary {
-      grid-area: summary;
-      width: 100%;
-      max-width: 680px;
-      min-width: 0;
-    }
-
-    .profile-visual {
-      grid-area: portrait;
-      margin: 0;
-      justify-self: end;
-      width: 100%;
-      max-width: 310px;
-      min-width: 0;
-    }
-
-    .profile-photo {
-      width: 260px;
-      height: 320px;
-      margin-left: auto;
-      object-fit: cover;
-      object-position: center top;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: var(--surface);
-      box-shadow: var(--shadow);
-    }
-
-    .profile-caption {
-      width: 260px;
-      margin: 14px 0 0 auto;
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 1.5;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin: 0 0 14px;
-      color: var(--navy);
-      font-size: 13px;
-      font-weight: 700;
-      line-height: 1.4;
-    }
-
-    .eyebrow::before {
-      content: "";
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--teal);
-    }
-
-    h1,
-    h2,
-    h3,
-    p {
-      margin-top: 0;
-    }
-
-    h1 {
-      margin-bottom: 14px;
-      color: var(--text);
-      font-size: 52px;
-      line-height: 1.08;
-      font-weight: 800;
-      letter-spacing: 0;
-    }
-
-    .identity {
-      margin: 0;
-      color: var(--secondary);
-      font-size: 18px;
-      line-height: 1.55;
-      font-weight: 600;
-    }
-
-    .future-identity {
-      display: inline-block;
-      margin-top: 6px;
-      color: var(--navy);
-    }
-
-    .hero-intro {
-      margin: 0 0 22px;
-      color: var(--secondary);
-      font-size: 18px;
-      line-height: 1.75;
-      overflow-wrap: break-word;
-    }
-
-    .hero-facts {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin: 0 0 24px;
-      padding: 0;
-      list-style: none;
-    }
-
-    .hero-facts li {
-      display: inline-flex;
-      align-items: center;
-      min-height: 34px;
-      max-width: 100%;
-      padding: 6px 11px;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      background: var(--surface);
-      color: var(--secondary);
-      font-size: 14px;
-      font-weight: 600;
-      line-height: 1.35;
-      overflow-wrap: anywhere;
-    }
-
-    .hero-facts li a {
-      color: inherit;
-      font-weight: inherit;
-      overflow-wrap: anywhere;
-    }
-
-    .hero-facts li a:hover {
-      color: var(--blue);
-    }
-
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      width: 100%;
-      min-width: 0;
-    }
-
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 42px;
-      padding: 9px 15px;
-      border: 1px solid var(--blue);
-      border-radius: 8px;
-      background: var(--blue);
-      color: #fff;
-      font-size: 14px;
-      font-weight: 700;
-      line-height: 1.3;
-      text-decoration: none;
-    }
-
-    .button:hover {
-      background: var(--navy);
-      border-color: var(--navy);
-      text-decoration: none;
-    }
-
-    .button.secondary {
-      background: var(--surface);
-      color: var(--blue);
-    }
-
-    .button.secondary:hover {
-      background: var(--light-blue);
-      color: var(--navy);
-    }
-
-    .section {
-      padding: 48px 0;
-      border-top: 1px solid var(--border);
-    }
-
-    .section-heading {
-      display: grid;
-      grid-template-columns: 240px minmax(0, 1fr);
-      gap: 40px;
-      align-items: start;
-      min-width: 0;
-    }
-
-    h2 {
-      margin-bottom: 0;
-      color: var(--text);
-      font-size: 24px;
-      line-height: 1.25;
-      font-weight: 800;
-      letter-spacing: 0;
-    }
-
-    .section-kicker {
-      display: block;
-      margin-bottom: 8px;
-      color: var(--blue);
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 0;
-      text-transform: uppercase;
-    }
-
-    .section-body {
-      color: var(--secondary);
-      min-width: 0;
-    }
-
-    .section-body p {
-      margin-bottom: 16px;
-      max-width: 760px;
-    }
-
-    .section-body p:last-child {
-      margin-bottom: 0;
-    }
-
-    .interest-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
-      min-width: 0;
-    }
-
-    .interest-card,
-    .project-card,
-    .contact-card {
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: var(--surface);
-      min-width: 0;
-    }
-
-    .interest-card {
-      padding: 18px;
-    }
-
-    .interest-card h3,
-    .project-card h3 {
-      margin-bottom: 8px;
-      color: var(--text);
-      font-size: 17px;
-      line-height: 1.35;
-      font-weight: 800;
-      letter-spacing: 0;
-    }
-
-    .interest-card p {
-      margin: 0;
-      color: var(--secondary);
-      font-size: 15px;
-      line-height: 1.65;
-    }
-
-    .interest-card:last-child:nth-child(odd) {
-      grid-column: 1 / -1;
-    }
-
-    .projects {
-      display: grid;
-      gap: 16px;
-      min-width: 0;
-    }
-
-    .project-card {
-      padding: 22px;
-    }
-
-    .project-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: 0 0 12px;
-      padding: 0;
-      list-style: none;
-    }
-
-    .project-tags li {
-      padding: 4px 8px;
-      border-radius: 999px;
-      background: var(--tag-bg);
-      color: var(--navy);
-      font-size: 12px;
-      font-weight: 700;
-      line-height: 1.35;
-    }
-
-    .project-card p {
-      margin-bottom: 14px;
-      color: var(--secondary);
-    }
-
-    .project-card ul {
-      display: grid;
-      gap: 6px;
-      margin: 0;
-      padding-left: 18px;
-      color: var(--secondary);
-    }
-
-    .education-list {
-      display: grid;
-      gap: 18px;
-      max-width: 760px;
-    }
-
-    .education-item {
-      position: relative;
-      padding-left: 22px;
-      border-left: 2px solid var(--tag-bg);
-    }
-
-    .education-item::before {
-      content: "";
-      position: absolute;
-      left: -6px;
-      top: 4px;
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--blue);
-    }
-
-    .education-item h3 {
-      margin: 0 0 4px;
-      color: var(--text);
-      font-size: 17px;
-      line-height: 1.35;
-      font-weight: 800;
-      letter-spacing: 0;
-    }
-
-    .education-item p {
-      margin: 0;
-      color: var(--secondary);
-      line-height: 1.6;
-    }
-
-    .education-date {
-      color: var(--muted);
-      font-size: 14px;
-      font-weight: 700;
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
-      min-width: 0;
-    }
-
-    .contact-card {
-      min-width: 0;
-      padding: 18px;
-    }
-
-    .contact-label {
-      margin-bottom: 5px;
-      color: var(--muted);
-      font-size: 12px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0;
-    }
-
-    .contact-card a,
-    .contact-card span {
-      overflow-wrap: anywhere;
-      color: var(--text);
-      font-weight: 700;
-      line-height: 1.45;
-    }
-
-    .site-footer {
-      border-top: 1px solid var(--border);
-      padding: 28px 0 36px;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .footer-inner {
-      max-width: 1080px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 0 24px;
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-
-    @media (max-width: 860px) {
-      .nav {
-        height: auto;
-        min-height: 62px;
-        padding-top: 12px;
-        padding-bottom: 12px;
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 8px;
-      }
-
-      .nav-links {
-        width: 100%;
-        gap: 14px;
-        overflow-x: auto;
-        padding-bottom: 2px;
-      }
-
-      .hero {
-        grid-template-columns: 1fr;
-        grid-template-areas:
-          "intro"
-          "portrait"
-          "summary";
-        gap: 20px;
-        padding: 42px 0 42px;
-      }
-
-      .hero-summary {
-        max-width: 100%;
-      }
-
-      .profile-visual {
-        justify-self: start;
-        max-width: none;
-      }
-
-      .profile-photo {
-        width: 180px;
-        height: 220px;
-        margin-left: 0;
-      }
-
-      .profile-caption {
-        width: 100%;
-        margin-left: 0;
-      }
-
-      h1 {
-        font-size: 38px;
-        line-height: 1.12;
-      }
-
-      .identity,
-      .hero-intro {
-        font-size: 16px;
-      }
-
-      .section {
-        padding: 38px 0;
-      }
-
-      .section-heading {
-        grid-template-columns: 1fr;
-        gap: 18px;
-      }
-
-      .interest-grid,
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .interest-card:last-child:nth-child(odd) {
-        grid-column: auto;
-      }
-    }
-
-    @media (max-width: 520px) {
-      .container,
-      .nav,
-      .footer-inner {
-        padding-left: 18px;
-        padding-right: 18px;
-      }
-
-      .nav-links {
-        font-size: 13px;
-      }
-
-      h1 {
-        font-size: 34px;
-      }
-
-      .hero-facts {
-        display: grid;
-        grid-template-columns: 1fr;
-      }
-
-      .hero-facts li {
-        width: 100%;
-        justify-content: flex-start;
-      }
-
-      .actions {
-        display: grid;
-        grid-template-columns: 1fr;
-      }
-
-      .button {
-        width: 100%;
-      }
-    }
-
-    .section-caption { margin-top: 14px; color: var(--muted); font-size: 14px; }
-    .projects-intro { color: var(--secondary); margin-bottom: 2px; }
-    .project-card .project-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; padding: 0; list-style: none; }
-    .project-status { color: var(--teal) !important; font-size: 12px; font-weight: 700; margin-bottom: 8px !important; }
-    .project-card .project-features { margin-bottom: 14px; }
-    .project-card .project-note { font-size: 13px; color: var(--muted); margin-top: 14px; }
-    .project-links { display: flex; flex-wrap: wrap; gap: 12px 20px; font-size: 14px; font-weight: 700; }
-    .project-links a { overflow-wrap: anywhere; }
-    section[id] { scroll-margin-top: 100px; }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  </style>
+  <link rel="stylesheet" href="assets/site.css">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -694,9 +50,9 @@
     <nav class="nav" aria-label="Primary navigation">
       <a class="brand" href="#top">Wai Hang Wong</a>
       <div class="nav-links">
+        <a href="#projects">Open Source</a>
         <a href="#about">About</a>
         <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </div>
@@ -729,10 +85,33 @@
           <li>Embodied AI</li>
         </ul>
         <div class="actions" aria-label="Primary links">
-          <a class="button" href="#projects">Explore projects</a>
+          <a class="button" href="#projects">Explore open source</a>
           <a class="button secondary" href="mailto:2022312111106@whu.edu.cn">Email</a>
           <a class="button secondary" href="https://github.com/timesbye" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <h2 id="projects-title">Open Source</h2>
+      <article class="featured-project" aria-labelledby="openavatar-title">
+        <div class="feature-copy">
+          <h3 id="openavatar-title">OpenAvatar</h3>
+          <p>A Unity framework that turns structured model responses into avatar dialogue, expressions, and animation. Connect Ollama or your own JSON API.</p>
+          <p class="feature-stack">Unity · VRM · MIT License</p>
+          <div class="actions" aria-label="OpenAvatar links">
+            <a class="button" href="https://github.com/timesbye/OPEN-AVATAR#-quick-start">Quick Start</a>
+            <a class="button secondary" href="https://github.com/timesbye/OPEN-AVATAR">GitHub</a>
+          </div>
+        </div>
+        <figure class="feature-visual">
+          <img src="assets/openavatar-concept.webp" alt="A pearl-ceramic avatar in three-quarter view with lavender signal curves converging beside it" width="1600" height="1040" decoding="async">
+          <figcaption>OpenAvatar concept illustration</figcaption>
+        </figure>
+      </article>
+      <div class="work-links">
+        <a href="work.html#tools">Research tools</a>
+        <a href="work.html#case-studies">Project case studies</a>
       </div>
     </section>
 
@@ -747,7 +126,7 @@
             I’m a graduate student in artificial intelligence at Tsinghua Shenzhen International Graduate School. I studied artificial intelligence at Wuhan University before moving to Shenzhen.
           </p>
           <p>
-            I like building things people can try: an avatar that reacts as it speaks, a basketball replay that shows the clip behind each claim, and tools that make research easier to repeat.
+            I build prototypes to study how people correct an agent’s memory, inspect its outputs, and carry a conversation across devices.
           </p>
         </div>
       </div>
@@ -766,7 +145,7 @@
           </article>
           <article class="interest-card">
             <h3>Embodied Interfaces</h3>
-            <p>I build interfaces for avatars and robots, including work on how a conversation can continue when someone switches devices.</p>
+            <p>I build interfaces for avatars and robots. Metabotics explores how an agent can continue a conversation across wearables and robots.</p>
           </article>
           <article class="interest-card">
             <h3>Agent Evaluation</h3>
@@ -775,98 +154,6 @@
           <article class="interest-card">
             <h3>Human-AI Interaction</h3>
             <p>I design interfaces that let people check a result against its source or edit what the model produced.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="section" aria-labelledby="projects-title">
-      <div class="section-heading">
-        <div>
-          <span class="section-kicker">Projects</span>
-          <h2 id="projects-title">Selected Projects</h2>
-          <p class="section-caption">Open-source tools, prototypes, and community projects.</p>
-        </div>
-        <div class="projects">
-          <article class="project-card">
-            <p class="project-status">Research prototype</p>
-            <h3>Metabotics</h3>
-            <ul class="project-tags" aria-label="Metabotics research topics"><li>Agent memory</li><li>Robotics</li><li>Wearables</li></ul>
-            <p>A prototype exploring how the same AI agent can carry a conversation across different devices, including wearables and robots.</p>
-          </article>
-          <article class="project-card">
-            <p class="project-status">Hackathon prototype · Team 09</p>
-            <h3>GameTrace · The Second Game Tracer</h3>
-            <ul class="project-tags" aria-label="GameTrace · The Second Game Tracer technologies"><li>Basketball video</li><li>AI storytelling</li><li>AWS</li></ul>
-            <p>An AWS workbench for turning basketball footage into source-timed commentary and Second Look stories. It connects video evidence, storyboards, voice narration, overlays, rendering, and playback in one workflow.</p>
-            <ul class="project-features"><li>English commentary, subtitles, and slow-motion review</li><li>Source-linked evidence and editable video stories</li></ul>
-            <p class="project-note">Prototype demonstrations; player tracking and tactical interpretation remain under evaluation.</p>
-            <div class="project-links"><a href="https://dchsd7m4yjjvw.cloudfront.net/" target="_blank" rel="noopener noreferrer">Watch the demo <span aria-hidden="true">↗</span></a></div>
-          </article>
-
-          <article class="project-card">
-            <p class="project-status">Open-source framework</p>
-            <h3>OpenAvatar</h3>
-            <ul class="project-tags" aria-label="OpenAvatar technologies"><li>Unity</li><li>VRM</li><li>LLM interface</li></ul>
-            <p>A virtual agent interface that maps structured language-model responses to dialogue, avatar expressions, and animation. Built with Unity and VRM, it supports Ollama and custom JSON API providers.</p>
-            <ul class="project-features"><li>Expression and action control through structured responses</li><li>Configurable local and remote model connections</li></ul>
-            <div class="project-links"><a href="https://github.com/timesbye/OPEN-AVATAR" target="_blank" rel="noopener noreferrer">Source &amp; setup <span aria-hidden="true">↗</span></a></div>
-          </article>
-
-          <article class="project-card">
-            <p class="project-status">Open-source hackathon prototype</p>
-            <h3>ScamShield</h3>
-            <ul class="project-tags" aria-label="ScamShield technologies"><li>Android</li><li>Gemma</li><li>FastAPI</li></ul>
-            <p>An Android anti-scam prototype that combines local rules, Gemma-based analysis, and web checks to explain risks in user-authorized messages and screen content.</p>
-            <ul class="project-features"><li>Risk explanations and verification prompts</li><li>Android client with a Python backend</li></ul>
-            <p class="project-note">An experimental risk-checking assistant; detection effectiveness is not established.</p>
-            <div class="project-links"><a href="https://github.com/timesbye/ScamShield-Gemma4" target="_blank" rel="noopener noreferrer">Source &amp; demo guide <span aria-hidden="true">↗</span></a></div>
-          </article>
-
-          <article class="project-card">
-            <p class="project-status">Open-source workflow toolkit</p>
-            <h3>ReSearching Workflow Toolkit</h3>
-            <ul class="project-tags" aria-label="ReSearching Workflow Toolkit technologies"><li>Skills</li><li>Research tooling</li><li>Python</li></ul>
-            <p>Reusable prompt modules and project templates for literature review, critical ideation, experiment planning, figure making, writing, and review. The toolkit helps users carry context across stages of a research workflow.</p>
-            <ul class="project-features"><li>Task routing and reusable Skill modules</li><li>Project templates and a prompt-generating CLI</li></ul>
-            <div class="project-links"><a href="https://github.com/timesbye/ALL-in-ALL_ReSearching_Workflow_Skill" target="_blank" rel="noopener noreferrer">Source &amp; workflows <span aria-hidden="true">↗</span></a></div>
-          </article>
-
-          <article class="project-card">
-            <p class="project-status">Invitation-only beta</p>
-            <h3>DayDream</h3>
-            <ul class="project-tags" aria-label="DayDream technologies"><li>Personal writing</li><li>AI-assisted stories</li><li>Web app</li></ul>
-            <p>A diary and storybook workspace connecting everyday notes, calendar tasks, people cards, and editable chapters. Original facts stay available while users review and shape AI-assisted narratives before adding them to a book.</p>
-            <ul class="project-features"><li>Diary capture, chapter editing, and book reading</li><li>Account-separated workspaces and backup export</li></ul>
-            <div class="project-links"><a href="https://daydream-eight-beta.vercel.app/" target="_blank" rel="noopener noreferrer">Open DayDream · sign-in required <span aria-hidden="true">↗</span></a></div>
-          </article>
-
-          <article class="project-card">
-            <p class="project-status">Public MVP</p>
-            <h3>Gathering</h3>
-            <ul class="project-tags" aria-label="Gathering technologies"><li>Campus research</li><li>Questionnaires</li><li>Community</li></ul>
-            <p>A campus research community where researchers publish studies and participants contribute responses. It supports Markdown and TSV questionnaire imports, participation points, and result views.</p>
-            <ul class="project-features"><li>Study publishing, response collection, and withdrawal</li><li>Results charts and an administrator overview</li></ul>
-            <div class="project-links"><a href="https://gathering-campus.vercel.app/" target="_blank" rel="noopener noreferrer">Explore Gathering <span aria-hidden="true">↗</span></a></div>
-          </article>
-
-          <article class="project-card">
-            <p class="project-status">Deployed community · device prototypes in development</p>
-            <h3>Companion Protocol · 共伴协议</h3>
-            <ul class="project-tags" aria-label="Companion Protocol · 共伴协议 technologies"><li>Open robotics</li><li>Wearables</li><li>Human-agent interaction</li></ul>
-            <p>A developer community connecting wearables, AI agents, and open robots through project pages, documentation, and discussion. Reachy&amp;Us explores a smart-glasses-to-agent-to-Reachy-Mini interaction loop.</p>
-            <ul class="project-features"><li>Member profiles, discussions, replies, and project documentation</li><li>Interactive 3D companion and a Reachy&amp;Us project walkthrough</li></ul>
-            <p class="project-note">Reachy&amp;Us is a hackathon prototype; the project page includes architecture and preset examples.</p>
-            <div class="project-links"><a href="https://cpc-robot.vercel.app/" target="_blank" rel="noopener noreferrer">Visit the community <span aria-hidden="true">↗</span></a><a href="https://cpc-robot.vercel.app/projects/reachy-and-us" target="_blank" rel="noopener noreferrer">Reachy&amp;Us project <span aria-hidden="true">↗</span></a></div>
-          </article>
-
-          <article class="project-card">
-            <p class="project-status">Open-source learning template</p>
-            <h3>Campus Interaction Platform</h3>
-            <ul class="project-tags" aria-label="Campus Interaction Platform technologies"><li>JavaWeb</li><li>MySQL</li><li>Tomcat</li></ul>
-            <p>A starter template for campus task collaboration, built with Servlet, JSP, JDBC, MySQL, and Tomcat. It brings together accounts, task publishing, order tracking, comments, messaging, and administration.</p>
-            <ul class="project-features"><li>End-to-end campus collaboration examples</li><li>A codebase for learning and rapid prototyping</li></ul>
-            <div class="project-links"><a href="https://github.com/timesbye/campus-interaction-platform" target="_blank" rel="noopener noreferrer">Source &amp; setup <span aria-hidden="true">↗</span></a></div>
           </article>
         </div>
       </div>
@@ -922,7 +209,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <span>&copy; 2026 Wai Hang Wong</span>
-      <span>Last updated November 2026</span>
+      <span>Last updated December 2026</span>
     </div>
   </footer>
 </body>
